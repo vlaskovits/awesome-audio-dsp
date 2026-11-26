@@ -33,6 +33,7 @@ A list of ready-made libraries for DSP. These can be a great resource for learni
 - [SST Filters](https://github.com/surge-synthesizer/sst-filters), [SST Waveshapers](https://github.com/surge-synthesizer/sst-waveshapers), [SST Oscillators](https://github.com/surge-synthesizer/sst-oscillators-mit), [SST Effects](https://github.com/surge-synthesizer/sst-effects), [SST Basic Blocks](https://github.com/surge-synthesizer/sst-basic-blocks) - Various DSP algorithms used by the [Surge Synthesizer Team](https://surge-synth-team.org/)
 - [synfx-dsp](https://github.com/WeirdConstructor/synfx-dsp) - A comprehensive DSP library in Rust, used by the [HexoSynth] synthesizer plugin.
 - [valib](https://github.com/SolarLiner/valib) - A Rust library of reusable blocks for musical DSP.
+- [Yuby](https://github.com/gaborszanto/yubysdk) - A fast, low-latency, cross-platform audio engine with player, effects, analysis, and stem separation built in. Commercial use requires a paid license.
 
 # Development Aides
 
